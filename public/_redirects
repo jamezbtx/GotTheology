@@ -77,6 +77,14 @@
 /numbers/*         /bible/numbers/:splat 301
 /deuteronomy       /bible/deuteronomy/  301
 /deuteronomy/*     /bible/deuteronomy/:splat 301
+/joshua            /bible/joshua/  301
+/joshua/*          /bible/joshua/:splat 301
+/judges            /bible/judges/  301
+/judges/*          /bible/judges/:splat 301
+/1-samuel          /bible/1-samuel/  301
+/1-samuel/*        /bible/1-samuel/:splat 301
+/2-samuel          /bible/2-samuel/  301
+/2-samuel/*        /bible/2-samuel/:splat 301
 
 # Renamed passage units
 /bible/3-john/1/9-15  /bible/3-john/1/9-14  301
